@@ -1,4 +1,4 @@
-#Coding Standards<br>Ease Templates
+# Ease Templates Coding Standards
 
 When writing Ease templates, we recommend you to follow these coding standards:
 
