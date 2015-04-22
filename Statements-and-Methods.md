@@ -1,4 +1,4 @@
-# Statements and Methods
+# Ease Templates Statements and Methods
 
 Statements
 * [for (endfor)](#for)
