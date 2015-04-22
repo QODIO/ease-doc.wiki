@@ -1,4 +1,4 @@
-# Ease Template Structure<br>Ease Templates Reference
+# Ease Template Structure
 
 ### File and Folder Structure
 * `[assets]`: This folder contains all the assets (css, javascript, images, fonts, etc.)
