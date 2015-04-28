@@ -1,6 +1,8 @@
 # Ease Template Structure
 
 ### File and Folder Structure
+
+&nbsp;
 ####`assets`: 
 This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `[css]`: This folder contains all the css files of the template
@@ -16,7 +18,10 @@ This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `[fonts]`: Normally used for embedded fonts
   * `[images]`: Normally used for images
   * `[js]`: Normally used for javascript
-* `[contentitems]`: This folder contains all the contentitem templates 
+
+&nbsp;
+####`contentitems`:
+This folder contains all the contentitem templates 
   * `album.ease`: Template file for the album contentitems
   * `albumcollection_album.ease`: Template file for the albumcollection contentitem (after you open a albumcollection)
   * `albumcollection_layout1.ease`: Template file for the albumcollection contentitem with layout 1 (Grid)
@@ -35,7 +40,10 @@ This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `textitem_layout5.ease`: Template file for the textitem contentitem with layout 5
   * `textitem_layout6.ease`: Template file for the textitem contentitem with layout 6
   * `textitem_layout7.ease`: Template file for the textitem contentitem with layout 7
-* `[globalitems]`: This folder contains all the globalitems templates
+
+&nbsp;
+####`globalitems`:
+This folder contains all the globalitems templates
   * `adgroup.ease`: Template file for the adgroup globalitem
   * `calendar.ease`: Template file for the calendar globalitem
   * `calendaritem.ease`: Template file for the calendaritem globalitem
@@ -49,7 +57,8 @@ This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `products_active_filters.ease`: Template file for the products_active_filters globalitem
   * `simpleitem.ease`: Template file for the simpleitem globalitem
   * `slideshow.ease`: Template file for the slideshow globalitem
-* `[pages]`: This folder contains all the main pages of the site
+####`pages`:
+This folder contains all the main pages of the site
   * `page_calendar.ease`: Template file for the calendar events list page
   * `page_calendaritem.ease`: Template file for the calendar event page
   * `page_contentitems.ease`: Template file for the contentitems pages (These are the dynamic pages)
@@ -59,5 +68,7 @@ This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `page_newsletter_unsubscribe_success.ease`: Template file for the newsletter successful unsubscribe landing page 
   * `page_product.ease`: Template file for the product page (single product)
   * `page_products.ease`: Template file for the products list page
+
+&nbsp;
 * `masterpage.ease`: The main template file, which all others are nested to. This template contains the main structure (<head>, <body,> etc...)
 * `page_newsletter_email.html`: Html template file for the newsletter
