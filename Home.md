@@ -18,7 +18,7 @@ This document describes the syntax and semantics of the Ease Template engine and
 
 
 &nbsp;
-##Synopsis
+## Synopsis
 
 A template is simply a text file. It can generate any text-based format (HTML, XML, CSV, LaTeX, etc.). It has the extension, .ease.
 
@@ -49,7 +49,7 @@ There are two kinds of delimiters: `{% ... %}` and `{{ ... }}`. The first one is
 
 
 &nbsp;
-##IDEs Integration
+## IDEs Integration
 
 The Ease template engine is based on the syntax of the Twig template engine. Therefor many IDEs support syntax highlighting and auto-completion for Ease (as long as they support Twig):
 * Textmate via the [Twig bundle](https://github.com/Anomareh/PHP-Twig.tmbundle)
@@ -68,7 +68,7 @@ The Ease template engine is based on the syntax of the Twig template engine. The
 
 
 &nbsp;
-##Variables
+## Variables
 
 Variables may have attributes or elements you can access, too. You can use a dot (.) or ([]) to access child attributes of a variable:
 
@@ -81,11 +81,11 @@ Variables may have attributes or elements you can access, too. You can use a dot
 
 
 &nbsp;
-##Global Variables
+## Global Variables
 
 The following variables are always available in templates:
 
-##### Site:
+#### Site:
 * `application`.`name`: The name of the site
 * `application`.`description`: The description of the site
 * `analytics`.`id`: The Google Analytics ID
@@ -95,7 +95,7 @@ The following variables are always available in templates:
 * `language`.`ease`: The currently chosen Ease language
 * `language`.`url`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
 
-##### Ease:
+#### Ease:
 * `ease`.`languages`.`#`: A numeric array containing all the available languages
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
 * `ease`.`settings`.`filescollections`.`allowed_filetypes`: A numeric array containing all the allowed filetypes for filescollections
@@ -109,13 +109,13 @@ The following variables are always available in templates:
 * `ease`.`loggedin`: True if user is logged in
 * `ease`.`version`: The current version of Ease
 
-##### Passed data:
+#### Passed data:
 * `GET`: An array containing all the provided GET variables
 * `POST`: An array containing all the provided GET variables
 
 
 &nbsp;
-##Setting Variables
+## Setting Variables
 
 You can assign values to variables inside code blocks. Assignments use the set tag:
 
@@ -126,7 +126,7 @@ You can assign values to variables inside code blocks. Assignments use the set t
 ```
 
 &nbsp;
-##Filters
+## Filters
 
 Variables can be modified by filters. Filters are separated from the variable by a pipe symbol (|) and may have optional arguments in parentheses. Multiple filters can be chained. The output of one filter is applied to the next.
 
@@ -154,7 +154,7 @@ Go to the [filters](4.-Template-Filters) page to learn more about built-in filte
 
 
 &nbsp;
-##Functions
+## Functions
 
 Functions can be called to generate content. Functions are called by their name followed by parentheses (()) and may have arguments.
 
@@ -170,7 +170,7 @@ Go to the [functions](3.-Template-Functions) page to learn more about the built-
 
 
 &nbsp;
-##Control Structure
+## Control Structure
 
 A control structure refers to all those things that control the flow of a program - conditionals (i.e. `if`/`elseif`/`else`), `for`-loops, as well as things like blocks. Control structures appear inside `{% ... %}` blocks.
 
@@ -200,7 +200,7 @@ Go to the [statements](2.-Template-Statements) page to learn more about built-in
 
 
 &nbsp;
-##Comments
+## Comments
 
 To comment-out part of a line in a template, use the comment syntax `{# ... #}`. This is useful for debugging or to add information for other template designers or yourself:
 
@@ -214,7 +214,7 @@ To comment-out part of a line in a template, use the comment syntax `{# ... #}`.
 
 
 &nbsp;
-##Including other Templates
+## Including other Templates
 
 The include tag is useful to include a template and return the rendered content of that template into the current one:
 
@@ -244,11 +244,11 @@ This behavior depends on the application embedding Ease Template.
 
 
 &nbsp;
-##HTML Escaping
+## HTML Escaping
 
 When generating HTML from templates, there's always a risk that a variable will include characters that affect the resulting HTML. Ease Template supports escaping of variables.
 
-####Working with Manual Escaping
+#### Working with Manual Escaping
 
 It is *your* responsibility to escape variables if needed. What to escape? Any variable you don't trust.
 
@@ -267,7 +267,7 @@ By default, the `escape` filter uses the *html* strategy, but depending on the e
 
 
 &nbsp;
-##Escaping
+## Escaping
 
 It is sometimes desirable or even necessary to have Ease Template ignore parts it would otherwise handle as variables or blocks. For example if the default syntax is used and you want to use {{ as raw string in the template and not start a variable you have to use a trick.
 
@@ -279,7 +279,7 @@ The easiest way is to output the variable delimiter ({{) by using a variable exp
 
 
 &nbsp;
-##Expressions
+## Expressions
 Ease Template allows expressions everywhere. These work very similar to regular PHP and even if you're not working with PHP you should feel comfortable with it.
 
 ```twig
@@ -296,7 +296,7 @@ Ease Template allows expressions everywhere. These work very similar to regular 
 
 
 &nbsp;
-####Literals
+#### Literals
 
 The simplest form of expressions are literals. Literals are representations for PHP types such as strings, numbers, and arrays. The following literals exist:
 
@@ -331,7 +331,7 @@ Arrays and hashes can be nested:
 
 
 &nbsp;
-####Other Operators
+#### Other Operators
 
 The following operators are very useful but don't fit into any of the other categories:
 
