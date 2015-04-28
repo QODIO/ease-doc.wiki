@@ -8,6 +8,13 @@ This document describes the syntax and semantics of the Ease Template engine and
 * [Global Variables](#global-variables)
 * [Setting Variables](#setting-variables)
 * [Filters](#filters)
+* [Functions](#functions)
+* [Control Structure](#control-structure)
+* [Comments](#comments)
+* [Including other Templates](#including-other-templates)
+* [HTML Escaping](#html-escaping)
+* [Escaping](#escaping)
+* [Expressions](#expressions)
 
 ##Synopsis
 
