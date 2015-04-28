@@ -61,6 +61,8 @@ This folder contains all the globalitems templates
   * `products_active_filters.ease`: Template file for the products_active_filters globalitem
   * `simpleitem.ease`: Template file for the simpleitem globalitem
   * `slideshow.ease`: Template file for the slideshow globalitem
+
+&nbsp;
 ####`pages`:
 This folder contains all the main pages of the site
   * `page_calendar.ease`: Template file for the calendar events list page
