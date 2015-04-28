@@ -252,7 +252,7 @@ When generating HTML from templates, there's always a risk that a variable will 
 
 It is *your* responsibility to escape variables if needed. What to escape? Any variable you don't trust.
 
-Escaping works by piping the variable through the [`escape`](4.-Template-Filters#escape) or `e` filter:
+Escaping works by piping the variable through the [`escape`](4.-Template-Filters#escape-e) or [`e`](4.-Template-Filters#escape-e) filter:
 
 ```twig
 {{ user.username|e }}
