@@ -191,6 +191,7 @@ The [if](2.-Template-Statements#if) statement can be used to test an expression:
     </ul>
 {% endif %}
 ```
+Go to the [statements](2.-Template-Statements) page to learn more about built-in statements.
 
 
 &nbsp;
