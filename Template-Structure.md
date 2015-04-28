@@ -3,7 +3,7 @@
 ### File and Folder Structure
 
 #### *root*
-* `masterpage.ease`: The main template file, which all others are nested to. This template contains the main structure (<head>, <body,> etc...)
+* `masterpage.ease`: The main template file, which all others are nested to. This template contains the main structure (\<head\>, \<body\>, etc...)
 * `page_newsletter_email.html`: Html template file for the newsletter
 
 &nbsp;
