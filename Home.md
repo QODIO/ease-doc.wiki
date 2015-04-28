@@ -145,7 +145,7 @@ To apply a filter on a section of code, wrap it in the filter tag:
 {% endfilter %}
 ```
 
-Go to the [filters](3.-Filters-Reference) page to learn more about built-in filters.
+Go to the [filters](4.-Template-Filters) page to learn more about built-in filters.
 
 
 &nbsp;
@@ -161,7 +161,7 @@ For instance, the range function returns a list containing an arithmetic progres
 {% endfor %}
 ```
 
-Go to the [functions]() page to learn more about the built-in functions.
+Go to the [functions](3.-Template-Functions) page to learn more about the built-in functions.
 
 
 &nbsp;
@@ -169,7 +169,7 @@ Go to the [functions]() page to learn more about the built-in functions.
 
 A control structure refers to all those things that control the flow of a program - conditionals (i.e. `if`/`elseif`/`else`), `for`-loops, as well as things like blocks. Control structures appear inside `{% ... %}` blocks.
 
-For example, to display a list of users provided in a variable called *users*, use the [for]() tag:
+For example, to display a list of users provided in a variable called *users*, use the [for](2.-Template-Statements#for) statement:
 
 ```twig
 <h1>Members</h1>
@@ -180,7 +180,7 @@ For example, to display a list of users provided in a variable called *users*, u
 </ul>
 ```
 
-The [if]() tag can be used to test an expression:
+The [if](2.-Template-Statements#if) statement can be used to test an expression:
 
 ```twig
 {% if users|length > 0 %}
@@ -246,7 +246,7 @@ When generating HTML from templates, there's always a risk that a variable will 
 
 It is *your* responsibility to escape variables if needed. What to escape? Any variable you don't trust.
 
-Escaping works by piping the variable through the [`escape`]() or `e` filter:
+Escaping works by piping the variable through the [`escape`](4.-Template-Filters#escape) or `e` filter:
 
 ```twig
 {{ user.username|e }}
