@@ -1,7 +1,7 @@
 # Ease Template Structure
 
 ### File and Folder Structure
-#####`[assets]`: 
+####`assets`: 
 This folder contains all the assets (css, javascript, images, fonts, etc.)
   * `[css]`: This folder contains all the css files of the template
     * `[gridator]`: This folder contains Gridator
