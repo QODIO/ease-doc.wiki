@@ -2,6 +2,12 @@
 
 This document describes the syntax and semantics of the Ease Template engine and will be most useful as reference to those creating Ease templates. 
 
+* [Synopsis](#synopsis)
+* [IDEs Integration](#ides-integration)
+* [Variables](#variables)
+* [Global Variables](#global-variables)
+* [Setting Variables](#setting-variables)
+* [Filters](#filters)
 
 ##Synopsis
 
