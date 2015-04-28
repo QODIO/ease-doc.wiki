@@ -85,25 +85,17 @@ Variables may have attributes or elements you can access, too. You can use a dot
 
 The following variables are always available in templates:
 
-application
+##### Site:
 * `application`.`name`: The name of the site
 * `application`.`description`: The description of the site
-
-analytics
 * `analytics`.`id`: The Google Analytics ID
-
-addthis
 * `addthis`.`id`: The AddThis ID
-
-domain
 * `domain`.`url`: Site domain name
-
-language
 * `language`.`site`: The currently chosen site language
 * `language`.`ease`: The currently chosen Ease language
 * `language`.`url`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
 
-ease
+##### Ease:
 * `ease`.`languages`.`#`: A numeric array containing all the available languages
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
 * `ease`.`settings`.`filescollections`.`allowed_filetypes`: A numeric array containing all the allowed filetypes for filescollections
@@ -117,10 +109,8 @@ ease
 * `ease`.`loggedin`: True if user is logged in
 * `ease`.`version`: The current version of Ease
 
-GET
+##### Passed data:
 * `GET`: An array containing all the provided GET variables
-
-POST
 * `POST`: An array containing all the provided GET variables
 
 
