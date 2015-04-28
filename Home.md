@@ -16,6 +16,8 @@ This document describes the syntax and semantics of the Ease Template engine and
 * [Escaping](#escaping)
 * [Expressions](#expressions)
 
+
+&nbsp;
 ##Synopsis
 
 A template is simply a text file. It can generate any text-based format (HTML, XML, CSV, LaTeX, etc.). It has the extension, .ease.
@@ -46,6 +48,7 @@ Below is a minimal template that illustrates a few basics. We will cover further
 There are two kinds of delimiters: `{% ... %}` and `{{ ... }}`. The first one is used to execute statements such as for-loops, the latter prints the result of an expression to the template.
 
 
+&nbsp;
 ##IDEs Integration
 
 The Ease template engine is based on the syntax of the Twig template engine. Therefor many IDEs support syntax highlighting and auto-completion for Ease (as long as they support Twig):
@@ -64,6 +67,7 @@ The Ease template engine is based on the syntax of the Twig template engine. The
 * Atom via the [PHP-twig for atom](https://github.com/reesef/php-twig)
 
 
+&nbsp;
 ##Variables
 
 Variables may have attributes or elements you can access, too. You can use a dot (.) or ([]) to access child attributes of a variable:
@@ -76,6 +80,7 @@ Variables may have attributes or elements you can access, too. You can use a dot
 >It's important to know that the curly braces are not part of the variable but the print statement. When accessing variables inside tags, don't put the braces around them.
 
 
+&nbsp;
 ##Global Variables
 
 The following variables are always available in templates:
@@ -104,6 +109,7 @@ The following variables are always available in templates:
 * `POST`: An array containing all the provided GET variables
 
 
+&nbsp;
 ##Setting Variables
 
 You can assign values to variables inside code blocks. Assignments use the set tag:
@@ -114,6 +120,7 @@ You can assign values to variables inside code blocks. Assignments use the set t
 {% set foo = {'foo': 'bar'} %}
 ```
 
+&nbsp;
 ##Filters
 
 Variables can be modified by filters. Filters are separated from the variable by a pipe symbol (|) and may have optional arguments in parentheses. Multiple filters can be chained. The output of one filter is applied to the next.
@@ -141,6 +148,7 @@ To apply a filter on a section of code, wrap it in the filter tag:
 Go to the [filters](3.-Filters-Reference) page to learn more about built-in filters.
 
 
+&nbsp;
 ##Functions
 
 Functions can be called to generate content. Functions are called by their name followed by parentheses (()) and may have arguments.
@@ -156,6 +164,7 @@ For instance, the range function returns a list containing an arithmetic progres
 Go to the [functions]() page to learn more about the built-in functions.
 
 
+&nbsp;
 ##Control Structure
 
 A control structure refers to all those things that control the flow of a program - conditionals (i.e. `if`/`elseif`/`else`), `for`-loops, as well as things like blocks. Control structures appear inside `{% ... %}` blocks.
@@ -184,6 +193,7 @@ The [if]() tag can be used to test an expression:
 ```
 
 
+&nbsp;
 ##Comments
 
 To comment-out part of a line in a template, use the comment syntax `{# ... #}`. This is useful for debugging or to add information for other template designers or yourself:
@@ -196,6 +206,8 @@ To comment-out part of a line in a template, use the comment syntax `{# ... #}`.
 #}
 ```
 
+
+&nbsp;
 ##Including other Templates
 
 The include tag is useful to include a template and return the rendered content of that template into the current one:
@@ -225,6 +237,7 @@ You can access templates in subdirectories with a slash:
 This behavior depends on the application embedding Ease Template.
 
 
+&nbsp;
 ##HTML Escaping
 
 When generating HTML from templates, there's always a risk that a variable will include characters that affect the resulting HTML. Ease Template supports escaping of variables.
@@ -247,6 +260,7 @@ By default, the `escape` filter uses the *html* strategy, but depending on the e
 ```
 
 
+&nbsp;
 ##Escaping
 
 It is sometimes desirable or even necessary to have Ease Template ignore parts it would otherwise handle as variables or blocks. For example if the default syntax is used and you want to use {{ as raw string in the template and not start a variable you have to use a trick.
@@ -258,6 +272,7 @@ The easiest way is to output the variable delimiter ({{) by using a variable exp
 ```
 
 
+&nbsp;
 ##Expressions
 Ease Template allows expressions everywhere. These work very similar to regular PHP and even if you're not working with PHP you should feel comfortable with it.
 
@@ -274,6 +289,7 @@ Ease Template allows expressions everywhere. These work very similar to regular 
 > The operator precedence is as follows, with the lowest-precedence operators listed first: b-and, b-xor, b-or, or, and, ==, > !=, <, >, >=, <=, in, matches, starts with, ends with, .., +, -, ~, *, /, //, %, is, **, |, [], and .:
 
 
+&nbsp;
 ####Literals
 
 The simplest form of expressions are literals. Literals are representations for PHP types such as strings, numbers, and arrays. The following literals exist:
@@ -308,6 +324,7 @@ Arrays and hashes can be nested:
 > Using double-quoted or single-quoted strings has no impact on performance but string interpolation is only supported in double-quoted strings.
 
 
+&nbsp;
 ####Other Operators
 
 The following operators are very useful but don't fit into any of the other categories:
