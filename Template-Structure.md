@@ -2,6 +2,10 @@
 
 ### File and Folder Structure
 
+#### *root*
+* `masterpage.ease`: The main template file, which all others are nested to. This template contains the main structure (<head>, <body,> etc...)
+* `page_newsletter_email.html`: Html template file for the newsletter
+
 &nbsp;
 ####`assets`: 
 This folder contains all the assets (css, javascript, images, fonts, etc.)
@@ -68,7 +72,3 @@ This folder contains all the main pages of the site
   * `page_newsletter_unsubscribe_success.ease`: Template file for the newsletter successful unsubscribe landing page 
   * `page_product.ease`: Template file for the product page (single product)
   * `page_products.ease`: Template file for the products list page
-
-&nbsp;
-* `masterpage.ease`: The main template file, which all others are nested to. This template contains the main structure (<head>, <body,> etc...)
-* `page_newsletter_email.html`: Html template file for the newsletter
