@@ -138,7 +138,7 @@ To apply a filter on a section of code, wrap it in the filter tag:
 {% endfilter %}
 ```
 
-Go to the [filters]() page to learn more about built-in filters.
+Go to the [filters](3.-Filters-Reference) page to learn more about built-in filters.
 
 
 ##Functions
@@ -182,8 +182,6 @@ The [if]() tag can be used to test an expression:
     </ul>
 {% endif %}
 ```
-
-Go to the [tags]() page to learn more about the built-in tags.
 
 
 ##Comments
