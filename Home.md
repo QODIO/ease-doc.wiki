@@ -84,19 +84,25 @@ Variables may have attributes or elements you can access, too. You can use a dot
 ##Global Variables
 
 The following variables are always available in templates:
+
 application
 * `application`.`name`: The name of the site
 * `application`.`description`: The description of the site
+
 analytics
 * `analytics`.`id`: The Google Analytics ID
+
 addthis
 * `addthis`.`id`: The AddThis ID
+
 domain
 * `domain`.`url`: Site domain name
+
 language
 * `language`.`site`: The currently chosen site language
 * `language`.`ease`: The currently chosen Ease language
 * `language`.`url`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
+
 ease
 * `ease`.`languages`.`#`: A numeric array containing all the available languages
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
@@ -110,8 +116,10 @@ ease
 * `ease`.`settings`.`products`.`currency_patterns`.`en`: The currency patterns string for english localization
 * `ease`.`loggedin`: True if user is logged in
 * `ease`.`version`: The current version of Ease
+
 GET
 * `GET`: An array containing all the provided GET variables
+
 POST
 * `POST`: An array containing all the provided GET variables
 
