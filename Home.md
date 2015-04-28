@@ -93,10 +93,10 @@ The following variables are always available in templates:
 * `site`.`domain`.`url`: Site domain name
 * `site`.`language`: The currently chosen site language
 * `site`.`languages`: An array containing all the available languages and their urls: *[language]*.`code`, *[language]*.`url` 
-* `site`.`language_urls`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
+* `site`.`loggedin`: True if site user is logged in
 
 #### Ease:
-* `site`.`language`.`ease`: The currently chosen Ease language
+* `ease`.`language`: The currently chosen Ease language
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
 * `ease`.`settings`.`filescollections`.`allowed_filetypes`: A numeric array containing all the allowed filetypes for filescollections
 * `ease`.`settings`.`products`.`currency`: Currently chosen currency
@@ -106,7 +106,7 @@ The following variables are always available in templates:
 * `ease`.`settings`.`products`.`currency_patterns`.`fo`: The currency patterns string for faroese localization
 * `ease`.`settings`.`products`.`currency_patterns`.`da`: The currency patterns string for danish localization
 * `ease`.`settings`.`products`.`currency_patterns`.`en`: The currency patterns string for english localization
-* `ease`.`loggedin`: True if user is logged in
+* `ease`.`loggedin`: True if ease user is logged in
 * `ease`.`version`: The current version of Ease
 
 #### Passed data:
