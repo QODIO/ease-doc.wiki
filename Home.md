@@ -86,17 +86,17 @@ Variables may have attributes or elements you can access, too. You can use a dot
 The following variables are always available in templates:
 
 #### Site:
-* `application`.`name`: The name of the site
-* `application`.`description`: The description of the site
-* `analytics`.`id`: The Google Analytics ID
-* `addthis`.`id`: The AddThis ID
-* `domain`.`url`: Site domain name
-* `language`.`site`: The currently chosen site language
-* `language`.`ease`: The currently chosen Ease language
-* `language`.`url`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
+* `site`.`name`: The name of the site
+* `site`.`description`: The description of the site
+* `site`.`analytics`.`id`: The Google Analytics ID
+* `site`.`addthis`.`id`: The AddThis ID
+* `site`.`domain`.`url`: Site domain name
+* `site`.`language`: The currently chosen site language
+* `site`.`languages`: An array containing all the available languages and their urls: *[language]*.`code`, *[language]*.`url` 
+* `site`.`language_urls`.`...`: Contains the urls for language switching. E.g. `fo`, `da`, `en` etc.
 
 #### Ease:
-* `ease`.`languages`.`#`: A numeric array containing all the available languages
+* `site`.`language`.`ease`: The currently chosen Ease language
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
 * `ease`.`settings`.`filescollections`.`allowed_filetypes`: A numeric array containing all the allowed filetypes for filescollections
 * `ease`.`settings`.`products`.`currency`: Currently chosen currency
