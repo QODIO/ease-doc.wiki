@@ -88,16 +88,40 @@ The following variables are always available in templates:
 #### Site:
 * `site`.`name`: The name of the site
 * `site`.`description`: The description of the site
+* `site`.`keywords`: The keywords for the site
+* `site`.`author`: The author of the site
 * `site`.`analytics`.`id`: The Google Analytics ID
+* `site`.`facebook`.`app_id`: The Facebook App ID
 * `site`.`addthis`.`id`: The AddThis ID
-* `site`.`domain`.`url`: Site domain name
+* `site`.`domain`.`url`: The site domain name
+* `site`.`captcha`.`key`: The captha key
+* `site`.`url`: The current url
 * `site`.`language`: The currently chosen site language
 * `site`.`languages`: An array containing all the available languages and their urls: *[language]*.`code`, *[language]*.`url` 
-* `site`.`loggedin`: True if site user is logged in
+* `site`.`defaultCountryId`: The default country id, used in web shops
+* `site`.`isLive`: True if site has been set to be live
+* `site`.`debug`: True if debug mode is on
+* `site`.`showGrid`: True if grid is shown
+* `site`.`translation_replace`: ?
+* `site`.`info`: The info from the config file, like: site, address, phone, email, site_url
 
 #### Ease:
 * `ease`.`language`: The currently chosen Ease language
 * `ease`.`pagemenus`.`disabled`: True if page menus are disabled
+* `ease`.`modules`: A list of enabled modules
+* `ease`.`settings`.`forms`.`*`: All forms settings from config file
+* `ease`.`settings`.`calendars`.`*`: All calendars settings from config file
+* `ease`.`settings`.`contentgroups`.`*`: All contentgroups settings from config file
+* `ease`.`settings`.`filescollections`.`*`: All filescollections settings from config file
+* `ease`.`settings`.`schedules`.`*`: All schedules settings from config file
+* `ease`.`settings`.`albumcollections`.`*`: All albumcollections settings from config file
+* `ease`.`settings`.`lists`.`*`: All lists settings from config file
+* `ease`.`settings`.`menus`.`*`: All menus settings from config file
+* `ease`.`settings`.`newsgroups`.`*`: All newsgroups settings from config file
+* `ease`.`settings`.`newsletters`.`*`: All newsletters settings from config file
+* `ease`.`settings`.`products`.`*`: All products settings from config file
+* `ease`.`settings`.`slideshows`.`*`: All slideshows settings from config file
+* `ease`.`settings`.`users`.`*`: All users settings from config file
 * `ease`.`settings`.`filescollections`.`allowed_filetypes`: A numeric array containing all the allowed filetypes for filescollections
 * `ease`.`settings`.`products`.`currency`: Currently chosen currency
 * `ease`.`settings`.`products`.`locales`.`fo`: The string for faroese localization
@@ -106,12 +130,21 @@ The following variables are always available in templates:
 * `ease`.`settings`.`products`.`currency_patterns`.`fo`: The currency patterns string for faroese localization
 * `ease`.`settings`.`products`.`currency_patterns`.`da`: The currency patterns string for danish localization
 * `ease`.`settings`.`products`.`currency_patterns`.`en`: The currency patterns string for english localization
-* `ease`.`loggedin`: True if ease user is logged in
 * `ease`.`version`: The current version of Ease
+
+#### Logged in states:
+* `administrator`.`loggedin`: True if site administrator is logged in
+* `user`.`loggedin`: True if site user is logged in
 
 #### Passed data:
 * `GET`: An array containing all the provided GET variables
 * `POST`: An array containing all the provided GET variables
+* `COOKIE`: An array containing all the provided COOKIES
+
+#### Other:
+* `isDeveloper`: True if current IP address is found in the list of developer IP addresses
+* `translate`: All the translations
+
 
 
 &nbsp;
